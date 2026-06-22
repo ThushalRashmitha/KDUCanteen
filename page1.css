@@ -1,0 +1,221 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:#000;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    min-height:100vh;
+    padding:20px;
+}
+
+.container{
+    width:1400px;
+    max-width:100%;
+    height:800px;
+    background:#fff;
+    border-radius:25px;
+    overflow:hidden;
+    display:flex;
+    box-shadow:0 10px 40px rgba(0,0,0,0.4);
+}
+
+/* LEFT SIDE */
+
+.left-panel{
+    width:55%;
+    background:("url(ChatGPT Image Jun 13, 2026, 02_43_46 PM.png)") center center/cover;
+    position:relative;
+}
+
+.overlay{
+    position:absolute;
+    top:25%;
+    left:50%;
+    transform:translateX(-50%);
+    text-align:center;
+    color:white;
+}
+
+.overlay h1{
+    font-size:120px;
+    font-family:serif;
+    font-weight:500;
+}
+
+.overlay h3{
+    letter-spacing:6px;
+    font-size:22px;
+}
+
+/* RIGHT SIDE */
+
+.right-panel{
+    width:45%;
+    background:#fafafa;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    padding:50px;
+}
+
+.logo{
+    width:70px;
+    height:70px;
+    border:2px solid #ffb562;
+    border-radius:50%;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    margin:auto;
+    color:#ff7b00;
+    font-size:30px;
+}
+
+.right-panel h2{
+    text-align:center;
+    font-size:50px;
+    margin-top:25px;
+}
+
+.right-panel p{
+    text-align:center;
+    color:#666;
+    margin-bottom:40px;
+}
+
+.input-box{
+    display:flex;
+    align-items:center;
+    background:white;
+    border:1px solid #ddd;
+    border-radius:15px;
+    padding:18px;
+    margin-bottom:20px;
+}
+
+.input-box i{
+    color:#ff7b00;
+    font-size:18px;
+}
+
+.input-box input{
+    width:100%;
+    border:none;
+    outline:none;
+    padding-left:15px;
+    font-size:17px;
+}
+
+.options{
+    display:flex;
+    justify-content:space-between;
+    margin:20px 0;
+}
+
+.options a{
+    color:#ff5a00;
+    text-decoration:none;
+    font-weight:600;
+}
+
+.login-btn{
+    width:100%;
+    background:linear-gradient(90deg,#ff7b00,#ff5500);
+    color:white;
+    border:none;
+    padding:20px;
+    border-radius:15px;
+    font-size:28px;
+    cursor:pointer;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:20px;
+    margin-top:10px;
+}
+
+.login-btn:hover{
+    opacity:0.9;
+}
+
+.divider{
+    margin:40px 0;
+    text-align:center;
+    position:relative;
+}
+
+.divider::before,
+.divider::after{
+    content:"";
+    position:absolute;
+    width:35%;
+    height:1px;
+    background:#ddd;
+    top:50%;
+}
+
+.divider::before{
+    left:0;
+}
+
+.divider::after{
+    right:0;
+}
+
+.social-login{
+    display:flex;
+    justify-content:center;
+    gap:20px;
+}
+
+.social-login button{
+    width:70px;
+    height:70px;
+    border:none;
+    background:white;
+    border-radius:15px;
+    font-size:30px;
+    cursor:pointer;
+    box-shadow:0 3px 10px rgba(0,0,0,0.1);
+}
+
+.signup{
+    text-align:center;
+    margin-top:30px;
+}
+
+.signup a{
+    color:#ff5a00;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:900px){
+
+    .container{
+        flex-direction:column;
+        height:auto;
+    }
+
+    .left-panel{
+        width:100%;
+        height:300px;
+    }
+
+    .right-panel{
+        width:100%;
+    }
+
+    .overlay h1{
+        font-size:70px;
+    }
+
+}

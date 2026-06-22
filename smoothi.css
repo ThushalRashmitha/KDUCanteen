@@ -1,0 +1,377 @@
+/* =========================
+   GOOGLE FONT
+========================= */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:#f5f5f5;
+}
+nav ul li a{
+    text-decoration: none;
+    color: #000;
+}
+
+nav ul li.active a{
+    color: orange;
+    font-weight: bold;
+}
+nav ul li a:hover{
+    color: orange; /* orange on hover */
+}
+
+/* =========================
+   NAVBAR
+========================= */
+
+.navbar{
+    width:100%;
+    height:80px;
+    background:#fff;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:0 50px;
+    box-shadow:0 2px 10px rgba(0,0,0,0.05);
+
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 9999;
+}
+.sidebar a {
+    color: black;
+    text-decoration: none;
+}
+.logo{
+    display:flex;
+    align-items:center;
+    gap:12px;
+}
+
+.logo img{
+    width:70px;
+    height:70px;
+    object-fit:contain;
+}
+
+.logo-text h2{
+    color:#ff6b00;
+    font-size:28px;
+    font-weight:700;
+}
+
+.logo-text p{
+    font-size:13px;
+    color:#666;
+}
+.logo img{
+    height:55px;
+}
+
+.navbar ul{
+    display:flex;
+    align-items:center;
+    gap:35px;
+    list-style:none;
+}
+
+.navbar ul li{
+    font-size:15px;
+    font-weight:600;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.navbar ul li i{
+    margin-right:6px;
+}
+
+.navbar ul li:hover{
+    color:#ff6b00;
+}
+
+.navbar .active{
+    color:#ff6b00;
+}
+
+/* =========================
+   HERO SECTION
+========================= */
+
+.hero{
+    position:relative;
+    width:100%;
+    height:300px;
+    overflow:hidden;
+}
+
+.slider{
+    width:100%;
+    height:100%;
+    position:relative;
+}
+
+.slide{
+    position:absolute;
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    opacity:0;
+    transition:.6s;
+}
+
+.slide.active{
+    opacity:1;
+}
+
+.slider-dots{
+    position:absolute;
+    bottom:15px;
+    left:50%;
+    transform:translateX(-50%);
+}
+
+.dot{
+    width:12px;
+    height:12px;
+    background:#fff;
+    border-radius:50%;
+    display:inline-block;
+    margin:0 4px;
+    cursor:pointer;
+}
+
+.dot.active{
+    background:#ff6b00;
+}
+
+/* =========================
+   MAIN CONTENT
+========================= */
+
+.main-content{
+    display:flex;
+    gap:25px;
+    padding:20px;
+}
+
+/* =========================
+   SIDEBAR
+========================= */
+
+.sidebar{
+    width:270px;
+    background:#fff;
+    padding:25px;
+    border-radius:12px;
+    height:fit-content;
+}
+
+.sidebar h2{
+    color:#ff6b00;
+    font-size:28px;
+    font-weight:700;
+}
+
+.title-line{
+    width:60px;
+    height:4px;
+    background:#ff6b00;
+    margin:10px 0 25px;
+    border-radius:20px;
+}
+
+.sidebar ul{
+    list-style:none;
+}
+
+.sidebar ul li{
+    display:flex;
+    align-items:center;
+    gap:12px;
+    padding:14px 16px;
+    border-radius:10px;
+    font-size:15px;
+    font-weight:600;
+    margin-bottom:8px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.sidebar ul li:hover{
+    background:#fff1e7;
+}
+
+.sidebar .selected{
+    background:#ffe2cf;
+    color:#ff6b00;
+}
+
+.sidebar ul li i{
+    font-size:20px;
+}
+
+.cat-icon{
+    width:24px;
+}
+
+/* =========================
+   SIDE AD
+========================= */
+
+.side-ad{
+    margin-top:20px;
+}
+
+.side-ad img{
+    width:100%;
+    border-radius:12px;
+}
+
+/* =========================
+   PRODUCTS GRID
+========================= */
+
+.products{
+    flex:1;
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:22px;
+}
+
+/* =========================
+   CARD
+========================= */
+
+.card{
+    background:#fff;
+    border-radius:12px;
+    overflow:hidden;
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-4px);
+    box-shadow:0 10px 25px rgba(0,0,0,.12);
+}
+
+.card img{
+    width:100%;
+    height:170px;
+    object-fit:cover;
+}
+
+.card-body{
+    padding:14px;
+}
+
+.card-top{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:5px;
+}
+
+.card h3{
+    font-size:16px;
+    font-weight:600;
+}
+
+.rating{
+    font-size:12px;
+    color:#777;
+}
+
+.price{
+    font-size:15px;
+    font-weight:600;
+    margin-bottom:12px;
+}
+
+.order-btn{
+    width:100%;
+    height:38px;
+    border:none;
+    background:#ff6b00;
+    color:#fff;
+    border-radius:6px;
+    font-size:14px;
+    font-weight:600;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.order-btn:hover{
+    background:#e85f00;
+}
+
+.likes{
+    text-align:right;
+    margin-top:10px;
+    color:#ff6b00;
+    font-size:13px;
+}
+
+.likes i{
+    margin-right:4px;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media(max-width:1200px){
+
+.products{
+    grid-template-columns:repeat(3,1fr);
+}
+
+}
+
+@media(max-width:900px){
+
+.main-content{
+    flex-direction:column;
+}
+
+.sidebar{
+    width:100%;
+}
+
+.products{
+    grid-template-columns:repeat(2,1fr);
+}
+
+}
+
+@media(max-width:600px){
+
+.products{
+    grid-template-columns:1fr;
+}
+
+.navbar{
+    flex-direction:column;
+    height:auto;
+    padding:15px;
+}
+
+.navbar ul{
+    gap:15px;
+    flex-wrap:wrap;
+    justify-content:center;
+}
+
+.hero{
+    height:220px;
+}
+
+}
