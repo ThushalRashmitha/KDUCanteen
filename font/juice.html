@@ -1,0 +1,1046 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>KDU Restaurant</title>
+
+<link rel="stylesheet" href="css/juice.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+</head>
+
+<body>
+
+<!-- ================= NAVBAR ================= -->
+
+<header class="navbar">
+
+    
+
+    <div class="logo">
+
+        <img src="ChatGPT_Image_Jun_15__2026__11_22_44_AM-removebg-preview.png" alt="KDU Logo">
+
+        <div class="logo-text">
+            <h2>KDU</h2>
+            <p>Southern Campus</p>
+        </div>
+
+    </div>
+    
+    <nav>
+
+       <ul>
+
+            <li>
+                <a href="home.html">
+                <i class="fa-solid fa-house"></i>
+                Home
+                </a>
+            </li>
+
+        
+
+            <li >
+            <a href="res.html">
+            <i class="fas fa-utensils"></i>
+            Restaurant
+            </a>
+            </li>
+
+            <li>
+                <a href="cafe.html">
+                <i class="fa-solid fa-mug-hot"></i>
+                Cafe
+                </a>
+            </li>
+
+            <li class="active">
+                <a href="juice.html">
+                <i class="fa-solid fa-glass-water"></i>
+                Juice Bar
+                </a>
+            </li>
+
+            <li>
+                <a href="about.html">
+                <i class="fa-solid fa-user"></i>
+                About Us
+                </a>
+            </li>
+
+            <li>
+                <a href="con.html">
+                <i class="fa-solid fa-phone"></i>
+                Contact
+                </a>
+            </li>
+
+        </ul>
+
+    </nav>
+
+</header>
+<br><br><br><br>
+
+<!-- ================= HERO SLIDER ================= -->
+
+<section class="hero">
+
+    <div class="slider">
+
+        <img src="apple.png"
+        class="slide active">
+
+        <img src="falood.png"
+        class="slide">
+
+        <img src="smothi.png"
+        class="slide">
+
+    </div>
+
+    <div class="slider-dots">
+
+        <span class="dot active"></span>
+        <span class="dot"></span>
+        <span class="dot"></span>
+
+    </div>
+
+</section>
+
+
+<!-- ================= MAIN CONTENT ================= -->
+
+<section class="main-content">
+
+    <!-- SIDEBAR -->
+
+    <aside class="sidebar">
+
+        <h2>Categories</h2>
+
+        <div class="title-line"></div>
+
+        <ul>
+
+            <li class="selected">
+                 <a  href="juice.html"></a>
+                    <i class="fa-solid fa-cloche"></i>
+                    All Dishes
+                 </a>
+            </li>
+
+            <li>
+                <a  href="fruit.html">
+                    <i class="fa-solid fa-glass-water"></i>
+                    Fruit juice
+                </a>
+            </li>
+
+        
+            <li  data-category="kottu">
+                <a href="faluda.html">
+                    <i class="fa-solid fa-glass-water"></i>
+                        Faluda juice
+                </a>
+            </li>
+
+            <li >
+                <a href="smoothi.html">
+                    <i class="fa-solid fa-glass-water"></i>
+                    Smoothies
+                </a>
+            </li>
+            
+            <li>
+                <a href="milk.html">
+                    <i class="fa-solid fa-glass-water"></i>
+                    Milkshakes
+                </a>
+            </li>
+            
+
+        </ul>
+
+        <!-- Advertisement -->
+
+        <div class="side-ad">
+
+            <img id="adImage"
+            src="apple2.png">
+
+        </div>
+
+    </aside>
+
+
+    <!-- PRODUCTS -->
+
+    <section class="products">
+
+        <!-- CARD 01 -->
+
+        <div class="card">
+
+            <img src="orange-juice.jpg">
+
+            <div class="card-body">
+
+                <div class="card-top">
+
+                    <h3>Orange Juice</h3>
+
+                    <span class="rating">
+                        ⭐ 5.2 (250)
+                    </span>
+
+                </div>
+
+                <p class="price">
+                    Rs 100.00
+                </p>
+
+               <button class="order-btn"
+onclick="document.getElementById('orangeJuiceModal').style.display='flex'">
+
+    <i class="fa-solid fa-cart-shopping"></i>
+
+    Order Now
+
+</button>
+
+                <div class="likes">
+
+                    <i class="fa-solid fa-heart"></i>
+
+                    1.9K
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- CARD 02 -->
+
+        <div class="card">
+
+            <img src="co.jpg">
+
+            <div class="card-body">
+
+                <div class="card-top">
+
+                    <h3>Chocolate Faluda</h3>
+
+                    <span class="rating">
+                        ⭐ 5.5 (130)
+                    </span>
+
+                </div>
+
+                <p class="price">
+                    Rs 200.00
+                </p>
+
+               <button class="order-btn"
+onclick="document.getElementById('chocolateFaludaModal').style.display='flex'">
+
+    <i class="fa-solid fa-cart-shopping"></i>
+
+    Order Now
+
+</button>
+
+                <div class="likes">
+
+                    <i class="fa-solid fa-heart"></i>
+
+                    1.6K
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- CARD 03 -->
+
+        <div class="card">
+
+            <img src="avocado-smoothie.jpg">
+
+            <div class="card-body">
+
+                <div class="card-top">
+
+                    <h3>Avocado Smoothie</h3>
+
+                    <span class="rating">
+                        ⭐ 3.7 (80)
+                    </span>
+
+                </div>
+
+                <p class="price">
+                    Rs 200.00
+                </p>
+
+               <button class="order-btn"
+onclick="document.getElementById('avocadoSmoothieModal').style.display='flex'">
+
+    <i class="fa-solid fa-cart-shopping"></i>
+
+    Order Now
+
+</button>
+
+                <div class="likes">
+
+                    <i class="fa-solid fa-heart"></i>
+
+                    1.6K
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- CARD 04 -->
+
+        <div class="card">
+
+            <img src="Oreo-Milkshake.png">
+
+            <div class="card-body">
+
+                <div class="card-top">
+
+                    <h3>Oreo Milkshake</h3>
+
+                    <span class="rating">
+                        ⭐ 6.7 (55)
+                    </span>
+
+                </div>
+
+                <p class="price">
+                    Rs 200.00
+                </p>
+
+               <button class="order-btn"
+onclick="document.getElementById('oreoMilkshakeModal').style.display='flex'">
+
+    <i class="fa-solid fa-cart-shopping"></i>
+
+    Order Now
+
+</button>
+
+                <div class="likes">
+
+                    <i class="fa-solid fa-heart"></i>
+
+                    3K
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- CARD 05 -->
+
+        <div class="card">
+
+            <img src="applejuice.jpg">
+
+            <div class="card-body">
+
+                <div class="card-top">
+
+                    <h3>Apple Juice</h3>
+
+                    <span class="rating">
+                        ⭐ 6.7 (150)
+                    </span>
+
+                </div>
+
+                <p class="price">
+                    Rs 100.00
+                </p>
+
+               <button class="order-btn"
+onclick="document.getElementById('appleJuiceModal').style.display='flex'">
+
+    <i class="fa-solid fa-cart-shopping"></i>
+
+    Order Now
+
+</button>
+
+                <div class="likes">
+
+                    <i class="fa-solid fa-heart"></i>
+
+                    9.1K
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- CARD 06 -->
+
+        <div class="card">
+
+            <img src="Mango-Smoothie-Get-Inspired-Everyday-8.jpg">
+
+            <div class="card-body">
+
+                <div class="card-top">
+
+                    <h3>Mango Smoothie</h3>
+
+                    <span class="rating">
+                        ⭐ 6.7 (250)
+                    </span>
+
+                </div>
+
+                <p class="price">
+                    Rs 100.00
+                </p>
+
+               <button class="order-btn"
+onclick="document.getElementById('mangoSmoothieModal').style.display='flex'">
+
+    <i class="fa-solid fa-cart-shopping"></i>
+
+    Order Now
+
+</button>
+
+                <div class="likes">
+
+                    <i class="fa-solid fa-heart"></i>
+
+                    4K
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+</section>
+<!-- FOOD MODAL - ORANGE JUICE -->
+
+<div class="food-modal" id="orangeJuiceModal">
+
+    <div class="food-modal-content">
+
+        <span class="close-btn"
+        onclick="document.getElementById('orangeJuiceModal').style.display='none'">
+            &times;
+        </span>
+
+        <div class="food-container">
+
+            <div class="food-image">
+
+                <div class="chef-badge">
+                    🍊 Fresh Juice
+                </div>
+
+                <img src="orange-juice.jpg"
+                alt="Orange Juice">
+
+            </div>
+
+            <div class="food-details">
+
+                <h2>Orange Juice</h2>
+
+                <div class="rating">
+                    ⭐ 5.2 (250 Reviews)
+                </div>
+
+                <div class="price">
+                    Rs 100.00
+                </div>
+
+                <p>
+                    Freshly squeezed Orange Juice made from ripe oranges,
+                    packed with Vitamin C and natural goodness. A refreshing
+                    drink perfect for any time of the day.
+                </p>
+
+                <h4>Sugar Level</h4>
+
+                <div class="spice-buttons">
+
+                    <button>No Sugar</button>
+                    <button class="active">Regular</button>
+                    <button>Extra Sweet</button>
+
+                </div>
+
+                <h4>Quantity</h4>
+
+                <div class="quantity">
+
+                    <button>-</button>
+
+                    <span>1</span>
+
+                    <button>+</button>
+
+                </div>
+
+                <div class="food-info">
+
+                    <div>
+                        🍊 <br>
+                        <span>Fresh Fruit</span>
+                    </div>
+
+                    <div>
+                        🔥 <br>
+                        <span>120 Kcal</span>
+                    </div>
+
+                    <div>
+                        🥤 <br>
+                        <span>Vitamin C Rich</span>
+                    </div>
+
+                </div>
+
+                <button class="cart-btn">
+
+                    <i class="fa-solid fa-cart-shopping"></i>
+                    Add To Cart
+
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+<!-- CHOCOLATE FALUDA MODAL -->
+
+<div class="food-modal" id="chocolateFaludaModal">
+
+    <div class="food-modal-content">
+
+        <span class="close-btn"
+        onclick="document.getElementById('chocolateFaludaModal').style.display='none'">
+            &times;
+        </span>
+
+        <div class="food-container">
+
+            <div class="food-image">
+
+                <div class="chef-badge">
+                    🍨 Faluda Special
+                </div>
+
+                <img src="co.jpg"
+                alt="Chocolate Faluda">
+
+            </div>
+
+            <div class="food-details">
+
+                <h2>Chocolate Faluda</h2>
+
+                <div class="rating">
+                    ⭐ 5.5 (130 Reviews)
+                </div>
+
+                <div class="price">
+                    Rs 200.00
+                </div>
+
+                <p>
+                    Delicious Chocolate Faluda prepared with rich chocolate syrup,
+                    creamy ice cream, jelly pieces, basil seeds, fresh milk,
+                    and sweet faluda noodles. A refreshing dessert drink perfect
+                    for chocolate lovers.
+                </p>
+
+                <h4>Sweet Level</h4>
+
+                <div class="spice-buttons">
+
+                    <button class="active">Regular</button>
+                    <button>Extra Sweet</button>
+                    <button>Less Sweet</button>
+
+                </div>
+
+                <h4>Quantity</h4>
+
+                <div class="quantity">
+
+                    <button>-</button>
+
+                    <span>1</span>
+
+                    <button>+</button>
+
+                </div>
+
+                <div class="food-info">
+
+                    <div>
+                        🕒 <br>
+                        <span>5-10 Min</span>
+                    </div>
+
+                    <div>
+                        🔥 <br>
+                        <span>420 Kcal</span>
+                    </div>
+
+                    <div>
+                        🍨 <br>
+                        <span>Best Seller</span>
+                    </div>
+
+                </div>
+
+                <button class="cart-btn">
+
+                    <i class="fa-solid fa-cart-shopping"></i>
+
+                    Add To Cart
+
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+<!-- AVOCADO SMOOTHIE MODAL -->
+
+<div class="food-modal" id="avocadoSmoothieModal">
+
+    <div class="food-modal-content">
+
+        <span class="close-btn"
+        onclick="document.getElementById('avocadoSmoothieModal').style.display='none'">
+            &times;
+        </span>
+
+        <div class="food-container">
+
+            <div class="food-image">
+
+                <div class="chef-badge">
+                    🥑 Smoothie Special
+                </div>
+
+                <img src="avocado-smoothie.jpg"
+                alt="Avocado Smoothie">
+
+            </div>
+
+            <div class="food-details">
+
+                <h2>Avocado Smoothie</h2>
+
+                <div class="rating">
+                    ⭐ 3.7 (80 Reviews)
+                </div>
+
+                <div class="price">
+                    Rs 200.00
+                </div>
+
+                <p>
+                    Fresh Avocado Smoothie blended with ripe avocados,
+                    chilled milk, honey, and natural ingredients.
+                    Rich in nutrients, creamy in texture, and perfect
+                    for a healthy and refreshing drink.
+                </p>
+
+                <h4>Sweet Level</h4>
+
+                <div class="spice-buttons">
+
+                    <button class="active">Regular</button>
+                    <button>Extra Sweet</button>
+                    <button>Less Sweet</button>
+
+                </div>
+
+                <h4>Quantity</h4>
+
+                <div class="quantity">
+
+                    <button>-</button>
+
+                    <span>1</span>
+
+                    <button>+</button>
+
+                </div>
+
+                <div class="food-info">
+
+                    <div>
+                        🕒 <br>
+                        <span>5-10 Min</span>
+                    </div>
+
+                    <div>
+                        🔥 <br>
+                        <span>280 Kcal</span>
+                    </div>
+
+                    <div>
+                        🥑 <br>
+                        <span>Healthy Choice</span>
+                    </div>
+
+                </div>
+
+                <button class="cart-btn">
+
+                    <i class="fa-solid fa-cart-shopping"></i>
+
+                    Add To Cart
+
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+<!-- OREO MILKSHAKE MODAL -->
+
+<div class="food-modal" id="oreoMilkshakeModal">
+
+    <div class="food-modal-content">
+
+        <span class="close-btn"
+        onclick="document.getElementById('oreoMilkshakeModal').style.display='none'">
+            &times;
+        </span>
+
+        <div class="food-container">
+
+            <div class="food-image">
+
+                <div class="chef-badge">
+                    🥤 Milkshake Special
+                </div>
+
+                <img src="Oreo-Milkshake.png"
+                alt="Oreo Milkshake">
+
+            </div>
+
+            <div class="food-details">
+
+                <h2>Oreo Milkshake</h2>
+
+                <div class="rating">
+                    ⭐ 6.7 (55 Reviews)
+                </div>
+
+                <div class="price">
+                    Rs 200.00
+                </div>
+
+                <p>
+                    Rich and creamy Oreo Milkshake blended with crushed Oreo
+                    cookies, fresh milk, vanilla ice cream, and chocolate syrup.
+                    A deliciously refreshing treat loved by all ages.
+                </p>
+
+                <h4>Sweet Level</h4>
+
+                <div class="spice-buttons">
+
+                    <button class="active">Regular</button>
+                    <button>Extra Sweet</button>
+                    <button>Less Sweet</button>
+
+                </div>
+
+                <h4>Quantity</h4>
+
+                <div class="quantity">
+
+                    <button>-</button>
+
+                    <span>1</span>
+
+                    <button>+</button>
+
+                </div>
+
+                <div class="food-info">
+
+                    <div>
+                        🕒 <br>
+                        <span>5-10 Min</span>
+                    </div>
+
+                    <div>
+                        🔥 <br>
+                        <span>390 Kcal</span>
+                    </div>
+
+                    <div>
+                        🍪 <br>
+                        <span>Customer Favorite</span>
+                    </div>
+
+                </div>
+
+                <button class="cart-btn">
+
+                    <i class="fa-solid fa-cart-shopping"></i>
+
+                    Add To Cart
+
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+<!-- APPLE JUICE MODAL -->
+
+<div class="food-modal" id="appleJuiceModal">
+
+    <div class="food-modal-content">
+
+        <span class="close-btn"
+        onclick="document.getElementById('appleJuiceModal').style.display='none'">
+            &times;
+        </span>
+
+        <div class="food-container">
+
+            <div class="food-image">
+
+                <div class="chef-badge">
+                    🍎 Fresh Juice
+                </div>
+
+                <img src="applejuice.jpg"
+                alt="Apple Juice">
+
+            </div>
+
+            <div class="food-details">
+
+                <h2>Apple Juice</h2>
+
+                <div class="rating">
+                    ⭐ 6.7 (150 Reviews)
+                </div>
+
+                <div class="price">
+                    Rs 100.00
+                </div>
+
+                <p>
+                    Freshly squeezed Apple Juice prepared using premium
+                    apples. Naturally sweet, refreshing, and packed with
+                    vitamins. Perfect for a healthy and energizing drink
+                    at any time of the day.
+                </p>
+
+                <h4>Sugar Level</h4>
+
+                <div class="spice-buttons">
+
+                    <button class="active">Regular</button>
+                    <button>Extra Sweet</button>
+                    <button>No Sugar</button>
+
+                </div>
+
+                <h4>Quantity</h4>
+
+                <div class="quantity">
+
+                    <button>-</button>
+
+                    <span>1</span>
+
+                    <button>+</button>
+
+                </div>
+
+                <div class="food-info">
+
+                    <div>
+                        🕒 <br>
+                        <span>3-5 Min</span>
+                    </div>
+
+                    <div>
+                        🔥 <br>
+                        <span>120 Kcal</span>
+                    </div>
+
+                    <div>
+                        🍎 <br>
+                        <span>100% Fresh</span>
+                    </div>
+
+                </div>
+
+                <button class="cart-btn">
+
+                    <i class="fa-solid fa-cart-shopping"></i>
+
+                    Add To Cart
+
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+<!-- MANGO SMOOTHIE MODAL -->
+
+<div class="food-modal" id="mangoSmoothieModal">
+
+    <div class="food-modal-content">
+
+        <span class="close-btn"
+        onclick="document.getElementById('mangoSmoothieModal').style.display='none'">
+            &times;
+        </span>
+
+        <div class="food-container">
+
+            <div class="food-image">
+
+                <div class="chef-badge">
+                    🥭 Smoothie Special
+                </div>
+
+                <img src="Mango-Smoothie-Get-Inspired-Everyday-8.jpg"
+                alt="Mango Smoothie">
+
+            </div>
+
+            <div class="food-details">
+
+                <h2>Mango Smoothie</h2>
+
+                <div class="rating">
+                    ⭐ 6.7 (250 Reviews)
+                </div>
+
+                <div class="price">
+                    Rs 100.00
+                </div>
+
+                <p>
+                    Refreshing Mango Smoothie made with ripe tropical mangoes,
+                    fresh milk, and crushed ice. Smooth, creamy, and naturally
+                    sweet, making it the perfect drink for a hot day.
+                </p>
+
+                <h4>Sweet Level</h4>
+
+                <div class="spice-buttons">
+
+                    <button>No Sugar</button>
+                    <button class="active">Regular</button>
+                    <button>Extra Sweet</button>
+
+                </div>
+
+                <h4>Quantity</h4>
+
+                <div class="quantity">
+
+                    <button>-</button>
+
+                    <span>1</span>
+
+                    <button>+</button>
+
+                </div>
+
+                <div class="food-info">
+
+                    <div>
+                        🕒 <br>
+                        <span>5-10 Min</span>
+                    </div>
+
+                    <div>
+                        🔥 <br>
+                        <span>220 Kcal</span>
+                    </div>
+
+                    <div>
+                        🥭 <br>
+                        <span>Fresh Mango</span>
+                    </div>
+
+                </div>
+
+                <button class="cart-btn">
+
+                    <i class="fa-solid fa-cart-shopping"></i>
+
+                    Add To Cart
+
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+<script src="js/juice.js"></script>
+
+</body>
+</html>

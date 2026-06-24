@@ -1,0 +1,1004 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>KDU Restaurant</title>
+
+<link rel="stylesheet" href="css/res.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+</head>
+
+<body>
+
+<!-- ================= NAVBAR ================= -->
+
+<header class="navbar">
+<br><br><br><br>
+    
+
+    <div class="logo">
+
+        <img src="ChatGPT_Image_Jun_15__2026__11_22_44_AM-removebg-preview.png" alt="KDU Logo">
+
+        <div class="logo-text">
+            <h2>KDU</h2>
+            <p>Southern Campus</p>
+        </div>
+
+    </div>
+    
+    <nav>
+
+        <ul>
+
+            <li>
+                <a href="home.html">
+                <i class="fa-solid fa-house"></i>
+                Home
+                </a>
+            </li>
+
+        
+
+            <li class="active">
+            <a href="res.html">
+            <i class="fas fa-utensils"></i>
+            Restaurant
+            </a>
+            </li>
+
+            <li>
+                <a href="cafe.html">
+                <i class="fa-solid fa-mug-hot"></i>
+                Cafe
+                </a>
+            </li>
+
+            <li >
+                <a href="juice.html">
+                <i class="fa-solid fa-glass-water"></i>
+                Juice Bar
+                </a>
+            </li>
+
+            <li>
+                <a href="about.html">
+                <i class="fa-solid fa-user"></i>
+                About Us
+                </a>
+            </li>
+
+            <li>
+                <a href="con.html">
+                <i class="fa-solid fa-phone"></i>
+                Contact
+                </a>
+            </li>
+
+        </ul>
+
+    </nav>
+
+</header>
+
+
+<!-- ================= HERO SLIDER ================= -->
+
+<section class="hero">
+
+    <div class="slider">
+
+        <img src="ChatGPT Image Jun 15, 2026, 05_34_20 PM.png"
+        class="slide active">
+
+        <img src="hh.png"
+        class="slide">
+
+        <img src="ChatGPT Image Jun 16, 2026, 01_04_31 PM.png"
+        class="slide">
+
+    </div>
+
+    <div class="slider-dots">
+
+        <span class="dot active"></span>
+        <span class="dot"></span>
+        <span class="dot"></span>
+
+    </div>
+
+</section>
+
+
+<!-- ================= MAIN CONTENT ================= -->
+
+<section class="main-content">
+
+    <!-- SIDEBAR -->
+
+    <aside class="sidebar">
+
+        <h2>Categories</h2>
+
+        <div class="title-line"></div>
+
+        <ul>
+
+            <li >
+                <a  href="res.html">
+                    <i class="fa-solid fa-cloche"></i>
+                    All Dishes
+                </a>
+            </li>
+
+            <li>
+                <a  href="resrice.html">
+                    <i class="fa-solid fa-bowl-rice"></i>
+                    Rice
+                </a>
+            </li>
+
+        
+            <li class="selected" data-category="kottu">
+                <a href="reskottu.html">
+                    <i class="fa-solid fa-bowl-food"></i>
+                        Kottu
+                </a>
+            </li>
+
+            <li >
+                <a href="resnool.html">
+                    <i class="fa-solid fa-bowl-food"></i>
+                    Noodles
+                </a>
+            </li>
+            
+            <li>
+                <a href="ressea.html">
+                    <i class="fa-solid fa-fish"></i>
+                    Sea Food
+                </a>
+            </li>
+            
+
+        </ul>
+
+        <!-- Advertisement -->
+
+        <div class="side-ad">
+
+            <img id="adImage"
+            src="WhatsApp Image 2026-06-16 at 9.05.46 PM.jpeg">
+
+        </div>
+
+    </aside>
+
+
+    <!-- PRODUCTS -->
+
+    <section class="products">
+
+        <!-- CARD 01 -->
+
+        <div class="card">
+
+            <img src="KUTTU-PORATTA.jpg">
+
+            <div class="card-body">
+
+                <div class="card-top">
+
+                    <h3>Chicken Kottu</h3>
+
+                    <span class="rating">
+                        ⭐ 8.2 (250)
+                    </span>
+
+                </div>
+
+                <p class="price">
+                    Rs 550.00
+                </p>
+
+                <button class="order-btn"
+onclick="openModal('chickenKottuModal')">
+    <i class="fa-solid fa-cart-shopping"></i>
+    Order Now
+</button>
+
+                <div class="likes">
+
+                    <i class="fa-solid fa-heart"></i>
+
+                    1K
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- CARD 02 -->
+
+        <div class="card">
+
+            <img src="IMG_0668.jpg">
+
+            <div class="card-body">
+
+                <div class="card-top">
+
+                    <h3>Cheese Kottu</h3>
+
+                    <span class="rating">
+                        ⭐ 8.5 (130)
+                    </span>
+
+                </div>
+
+                <p class="price">
+                    Rs 980.00
+                </p>
+
+                <button class="order-btn"
+onclick="openModal('cheeseKottuModal')">
+    <i class="fa-solid fa-cart-shopping"></i>
+    Order Now
+</button> 
+                <div class="likes">
+
+                    <i class="fa-solid fa-heart"></i>
+
+                    4.5K
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- CARD 03 -->
+
+        <div class="card">
+
+            <img src="PXL_20220309_155225205.PORTRAIT-2.jpg">
+
+            <div class="card-body">
+
+                <div class="card-top">
+
+                    <h3>Beef Kottu</h3>
+
+                    <span class="rating">
+                        ⭐ 8.7 (80)
+                    </span>
+
+                </div>
+
+                <p class="price">
+                    Rs 500.00
+                </p>
+
+                <button class="order-btn"
+onclick="openModal('beefKottuModal')">
+    <i class="fa-solid fa-cart-shopping"></i>
+    Order Now
+</button>
+
+                <div class="likes">
+
+                    <i class="fa-solid fa-heart"></i>
+
+                    1.1K
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- CARD 04 -->
+
+        <div class="card">
+
+            <img src="Prawn-Kottu-Negombo.webp">
+
+            <div class="card-body">
+
+                <div class="card-top">
+
+                    <h3>Seafood Kottu</h3>
+
+                    <span class="rating">
+                        ⭐ 8.7 (55)
+                    </span>
+
+                </div>
+
+                <p class="price">
+                    Rs 880.00
+                </p>
+
+                <button class="order-btn"
+onclick="openModal('seafoodKottuModal')">
+    <i class="fa-solid fa-cart-shopping"></i>
+    Order Now
+</button>
+                <div class="likes">
+
+                    <i class="fa-solid fa-heart"></i>
+
+                    1.8K
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- CARD 05 -->
+
+        <div class="card">
+
+            <img src="Kottu-756x471.avif">
+
+            <div class="card-body">
+
+                <div class="card-top">
+
+                    <h3>Mixed Kottu</h3>
+
+                    <span class="rating">
+                        ⭐ 4.7 (150)
+                    </span>
+
+                </div>
+
+                <p class="price">
+                    Rs 550.00
+                </p>
+
+                <button class="order-btn"
+onclick="openModal('mixedKottuModal')">
+    <i class="fa-solid fa-cart-shopping"></i>
+    Order Now
+</button>
+
+                <div class="likes">
+
+                    <i class="fa-solid fa-heart"></i>
+
+                    1.3K
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- CARD 06 -->
+
+        <div class="card">
+
+            <img src="de0a5945fe8e322a4d7711389c7a4830.avif">
+
+            <div class="card-body">
+
+                <div class="card-top">
+
+                    <h3>Vegetable Kottu</h3>
+
+                    <span class="rating">
+                        ⭐ 6.7 (250)
+                    </span>
+
+                </div>
+
+                <p class="price">
+                    Rs 500.00
+                </p>
+
+               <button class="order-btn"
+onclick="openModal('vegetableKottuModal')">
+    <i class="fa-solid fa-cart-shopping"></i>
+    Order Now
+</button>
+
+                <div class="likes">
+
+                    <i class="fa-solid fa-heart"></i>
+
+                    1.8K
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+</section>
+<!-- FOOD MODAL - CHICKEN KOTTU -->
+
+<div class="food-modal" id="chickenKottuModal">
+
+    <div class="food-modal-content">
+
+        <span class="close-btn"
+        onclick="closeModal('chickenKottuModal')">
+            &times;
+        </span>
+
+        <div class="food-container">
+
+            <div class="food-image">
+
+                <div class="chef-badge">
+                    🍗 KDU Special
+                </div>
+
+                <img src="KUTTU-PORATTA.jpg"
+                alt="Chicken Kottu">
+
+            </div>
+
+            <div class="food-details">
+
+                <h2>Chicken Kottu</h2>
+
+                <div class="rating">
+                    ⭐ 4.8 (250 Reviews)
+                </div>
+
+                <div class="price">
+                    Rs 550.00
+                </div>
+
+                <p>
+                    Delicious Chicken Kottu prepared with soft godamba roti,
+                    tender chicken pieces, fresh vegetables, eggs and special
+                    Sri Lankan spices. Freshly made by our experienced chefs
+                    and served hot with a rich aroma and authentic taste.
+                </p>
+
+                <h4>Spice Level</h4>
+
+                <div class="spice-buttons">
+
+                    <button class="active">Mild</button>
+                    <button>Medium</button>
+                    <button>Hot</button>
+
+                </div>
+
+                <h4>Quantity</h4>
+
+                <div class="quantity">
+
+                    <button>-</button>
+                    <span>1</span>
+                    <button>+</button>
+
+                </div>
+
+                <div class="food-info">
+
+                    <div>
+                        🕒 <br>
+                        <span>20-25 Min</span>
+                    </div>
+
+                    <div>
+                        🔥 <br>
+                        <span>580 Kcal</span>
+                    </div>
+
+                    <div>
+                        👨‍🍳 <br>
+                        <span>Best Seller</span>
+                    </div>
+
+                </div>
+
+                <button class="cart-btn">
+                    <i class="fa-solid fa-cart-shopping"></i>
+                    Add To Cart
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+<!-- FOOD MODAL - CHEESE KOTTU -->
+
+<div class="food-modal" id="cheeseKottuModal">
+
+    <div class="food-modal-content">
+
+        <span class="close-btn"
+        onclick="closeModal('cheeseKottuModal')">
+            &times;
+        </span>
+
+        <div class="food-container">
+
+            <div class="food-image">
+
+                <div class="chef-badge">
+                    🧀 Cheese Lover's Choice
+                </div>
+
+                <img src="IMG_0668.jpg"
+                alt="Cheese Kottu">
+
+            </div>
+
+            <div class="food-details">
+
+                <h2>Cheese Kottu</h2>
+
+                <div class="rating">
+                    ⭐ 4.9 (130 Reviews)
+                </div>
+
+                <div class="price">
+                    Rs 980.00
+                </div>
+
+                <p>
+                    Indulge in our creamy Cheese Kottu made with freshly
+                    chopped godamba roti, melted cheese, vegetables, eggs,
+                    and special seasonings. Rich, cheesy, and full of flavour,
+                    this premium kottu is a favourite among cheese lovers at
+                    KDU Southern Campus.
+                </p>
+
+                <h4>Spice Level</h4>
+
+                <div class="spice-buttons">
+
+                    <button class="active">Mild</button>
+                    <button>Medium</button>
+                    <button>Hot</button>
+
+                </div>
+
+                <h4>Quantity</h4>
+
+                <div class="quantity">
+
+                    <button>-</button>
+                    <span>1</span>
+                    <button>+</button>
+
+                </div>
+
+                <div class="food-info">
+
+                    <div>
+                        🕒 <br>
+                        <span>20-25 Min</span>
+                    </div>
+
+                    <div>
+                        🔥 <br>
+                        <span>750 Kcal</span>
+                    </div>
+
+                    <div>
+                        👨‍🍳 <br>
+                        <span>Premium Choice</span>
+                    </div>
+
+                </div>
+
+                <button class="cart-btn">
+                    <i class="fa-solid fa-cart-shopping"></i>
+                    Add To Cart
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+<!-- FOOD MODAL - BEEF KOTTU -->
+
+<div class="food-modal" id="beefKottuModal">
+
+    <div class="food-modal-content">
+
+        <span class="close-btn"
+        onclick="closeModal('beefKottuModal')">
+            &times;
+        </span>
+
+        <div class="food-container">
+
+            <div class="food-image">
+
+                <div class="chef-badge">
+                    🥩 Meat Lover's Choice
+                </div>
+
+                <img src="PXL_20220309_155225205.PORTRAIT-2.jpg"
+                alt="Beef Kottu">
+
+            </div>
+
+            <div class="food-details">
+
+                <h2>Beef Kottu</h2>
+
+                <div class="rating">
+                    ⭐ 4.8 (80 Reviews)
+                </div>
+
+                <div class="price">
+                    Rs 500.00
+                </div>
+
+                <p>
+                    Enjoy our delicious Beef Kottu made with tender beef,
+                    freshly chopped godamba roti, vegetables, eggs and
+                    authentic Sri Lankan spices. Cooked on a hot grill to
+                    deliver a rich flavour and satisfying taste in every bite.
+                </p>
+
+                <h4>Spice Level</h4>
+
+                <div class="spice-buttons">
+
+                    <button class="active">Mild</button>
+                    <button>Medium</button>
+                    <button>Hot</button>
+
+                </div>
+
+                <h4>Quantity</h4>
+
+                <div class="quantity">
+
+                    <button>-</button>
+                    <span>1</span>
+                    <button>+</button>
+
+                </div>
+
+                <div class="food-info">
+
+                    <div>
+                        🕒 <br>
+                        <span>20-25 Min</span>
+                    </div>
+
+                    <div>
+                        🔥 <br>
+                        <span>620 Kcal</span>
+                    </div>
+
+                    <div>
+                        👨‍🍳 <br>
+                        <span>Chef's Favourite</span>
+                    </div>
+
+                </div>
+
+                <button class="cart-btn">
+                    <i class="fa-solid fa-cart-shopping"></i>
+                    Add To Cart
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+<!-- FOOD MODAL - SEAFOOD KOTTU -->
+
+<div class="food-modal" id="seafoodKottuModal">
+
+    <div class="food-modal-content">
+
+        <span class="close-btn"
+        onclick="closeModal('seafoodKottuModal')">
+            &times;
+        </span>
+
+        <div class="food-container">
+
+            <div class="food-image">
+
+                <div class="chef-badge">
+                    🦐 Seafood Special
+                </div>
+
+                <img src="Prawn-Kottu-Negombo.webp"
+                alt="Seafood Kottu">
+
+            </div>
+
+            <div class="food-details">
+
+                <h2>Seafood Kottu</h2>
+
+                <div class="rating">
+                    ⭐ 4.9 (55 Reviews)
+                </div>
+
+                <div class="price">
+                    Rs 880.00
+                </div>
+
+                <p>
+                    Experience the rich taste of our Seafood Kottu prepared
+                    with fresh prawns, cuttlefish, fish, vegetables, eggs,
+                    and soft godamba roti. Expertly cooked with special
+                    Sri Lankan spices to create a delicious seafood feast
+                    loved by seafood enthusiasts.
+                </p>
+
+                <h4>Spice Level</h4>
+
+                <div class="spice-buttons">
+
+                    <button class="active">Mild</button>
+                    <button>Medium</button>
+                    <button>Hot</button>
+
+                </div>
+
+                <h4>Quantity</h4>
+
+                <div class="quantity">
+
+                    <button>-</button>
+                    <span>1</span>
+                    <button>+</button>
+
+                </div>
+
+                <div class="food-info">
+
+                    <div>
+                        🕒 <br>
+                        <span>25-30 Min</span>
+                    </div>
+
+                    <div>
+                        🔥 <br>
+                        <span>680 Kcal</span>
+                    </div>
+
+                    <div>
+                        👨‍🍳 <br>
+                        <span>Seafood Favourite</span>
+                    </div>
+
+                </div>
+
+                <button class="cart-btn">
+                    <i class="fa-solid fa-cart-shopping"></i>
+                    Add To Cart
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+<!-- FOOD MODAL - MIXED KOTTU -->
+
+<div class="food-modal" id="mixedKottuModal">
+
+    <div class="food-modal-content">
+
+        <span class="close-btn"
+        onclick="closeModal('mixedKottuModal')">
+            &times;
+        </span>
+
+        <div class="food-container">
+
+            <div class="food-image">
+
+                <div class="chef-badge">
+                    🍽️ Mixed Special
+                </div>
+
+                <img src="Kottu-756x471.avif"
+                alt="Mixed Kottu">
+
+            </div>
+
+            <div class="food-details">
+
+                <h2>Mixed Kottu</h2>
+
+                <div class="rating">
+                    ⭐ 4.7 (150 Reviews)
+                </div>
+
+                <div class="price">
+                    Rs 550.00
+                </div>
+
+                <p>
+                    Enjoy our delicious Mixed Kottu made with chicken,
+                    beef, egg, fresh vegetables and soft godamba roti.
+                    Expertly prepared with a blend of Sri Lankan spices,
+                    creating a rich flavour and satisfying meal for every
+                    food lover at KDU Southern Campus.
+                </p>
+
+                <h4>Spice Level</h4>
+
+                <div class="spice-buttons">
+
+                    <button class="active">Mild</button>
+                    <button>Medium</button>
+                    <button>Hot</button>
+
+                </div>
+
+                <h4>Quantity</h4>
+
+                <div class="quantity">
+
+                    <button>-</button>
+                    <span>1</span>
+                    <button>+</button>
+
+                </div>
+
+                <div class="food-info">
+
+                    <div>
+                        🕒 <br>
+                        <span>20-25 Min</span>
+                    </div>
+
+                    <div>
+                        🔥 <br>
+                        <span>650 Kcal</span>
+                    </div>
+
+                    <div>
+                        👨‍🍳 <br>
+                        <span>Customer Favourite</span>
+                    </div>
+
+                </div>
+
+                <button class="cart-btn">
+                    <i class="fa-solid fa-cart-shopping"></i>
+                    Add To Cart
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+<!-- FOOD MODAL - VEGETABLE KOTTU -->
+
+<div class="food-modal" id="vegetableKottuModal">
+
+    <div class="food-modal-content">
+
+        <span class="close-btn"
+        onclick="closeModal('vegetableKottuModal')">
+            &times;
+        </span>
+
+        <div class="food-container">
+
+            <div class="food-image">
+
+                <div class="chef-badge">
+                    🥗 Healthy Choice
+                </div>
+
+                <img src="de0a5945fe8e322a4d7711389c7a4830.avif"
+                alt="Vegetable Kottu">
+
+            </div>
+
+            <div class="food-details">
+
+                <h2>Vegetable Kottu</h2>
+
+                <div class="rating">
+                    ⭐ 4.6 (120 Reviews)
+                </div>
+
+                <div class="price">
+                    Rs 450.00
+                </div>
+
+                <p>
+                    Fresh and healthy Vegetable Kottu prepared with soft
+                    godamba roti, carrots, leeks, cabbage, onions and a
+                    blend of aromatic Sri Lankan spices. A nutritious and
+                    flavourful meal perfect for those who enjoy vegetarian
+                    dishes without compromising on taste.
+                </p>
+
+                <h4>Spice Level</h4>
+
+                <div class="spice-buttons">
+
+                    <button class="active">Mild</button>
+                    <button>Medium</button>
+                    <button>Hot</button>
+
+                </div>
+
+                <h4>Quantity</h4>
+
+                <div class="quantity">
+
+                    <button>-</button>
+                    <span>1</span>
+                    <button>+</button>
+
+                </div>
+
+                <div class="food-info">
+
+                    <div>
+                        🕒 <br>
+                        <span>15-20 Min</span>
+                    </div>
+
+                    <div>
+                        🔥 <br>
+                        <span>420 Kcal</span>
+                    </div>
+
+                    <div>
+                        👨‍🍳 <br>
+                        <span>Healthy Favourite</span>
+                    </div>
+
+                </div>
+
+                <button class="cart-btn">
+                    <i class="fa-solid fa-cart-shopping"></i>
+                    Add To Cart
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+<script src="js/res.js"></script>
+
+</body>
+</html>
